@@ -1,0 +1,9 @@
+services:
+
+  calculator-sum:
+    build: ./sum-service
+
+  calculator:
+    build: ./calc-service
+    ports:
+      - "50000:80"
