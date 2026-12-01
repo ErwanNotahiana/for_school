@@ -58,19 +58,26 @@ Un conteneur est une isolation une certaine partie de la machine avec son OS pou
 
 
 
-1. Dockerfile est préférable à la configuration manuelle d'un conteneur car on pourra de cette facon créer plusieurs conteneur à la chaine.
+1. Dockerfile est préférable à la configuration manuelle d'un conteneur car on pourra de cette facon créer plusieurs conteneur à la chaine. On y décrit les étapes nécessaire et les environnements nécessaire
+
+2\. Une image Docker est la sauvegarde des spécification d"un conteneur et un conteneur Docker est l'instanciation de cette image.
 
 
 
-2\. Une image Docker est la sauvegarde des spécification d"un conteneur et un conteneur Docker est l'instanciation de cette image 
+\###############################
+
+# ETAPE 4
+
+\###############################
 
 
+SI on écoute le port 80, on n'a pas de connectino car on n'a pas ouvert le port 80 de la VM pour ce service.
 
+1./ Docker compose permet de créer directement les conteneur et d'établire un réseau entre eux (qui appartiennent à un même service) avec la commande up et de les supprimer avec la comande down. On a ainsi une bonne orchestration pour le service avec ces 2 commandes
 
+2./ le docker-compose.yml déclare ses services, indique pour chacun le dossier contenant son Dockerfile et précise les ports à publier
 
-
-
-
+3./ Si la VM tombe en panne ou le serveur s'arrete, le service est aussi arreté.
 
 
 
