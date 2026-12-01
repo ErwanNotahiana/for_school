@@ -4,7 +4,11 @@
 
 \###############################
 
+####
+@ip: 10.0.2.15
 
+Le ping fonctionne parfaitement depuis le conteneur
+####
 
 1. Qu'est ce qu'une machine virtuelle
 
