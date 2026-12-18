@@ -4,7 +4,7 @@
 
 \###############################
 
-![Architecture de la calculatrice](architecture.png)
+![Architecture de la calculatrice](archi.png)
 
 \###############################
 
